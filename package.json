@@ -4,7 +4,7 @@
   "description": "An improved logging system for Node.js",
   "main": "./dist/index.js",
   "scripts": {
-    "test": "npm run prepare && ./node_modules/mocha/bin/mocha test/ --recursive --timeout=10000",
+    "test": "npm run prepare && mocha test/ --recursive --timeout=10000",
     "prepare": "node -e \"require('prepare-package')()\"",
     "prepare:watch": "node -e \"require('prepare-package/watch')()\""
   },
@@ -33,7 +33,7 @@
     "hooks": {}
   },
   "devDependencies": {
-    "mocha": "^8.4.0",
+    "mocha": "^11.8.2",
     "node-powertools": "^3.0.1",
     "prepare-package": "^2.3.0"
   },
