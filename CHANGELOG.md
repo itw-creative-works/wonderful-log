@@ -16,6 +16,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 ## [Unreleased]
+
+## [1.0.9] - 2026-12-28
+
 ### Changed
 - (no issue) - The tests run with a newer mocha, which starts on Node 26 too. What the package does is unchanged.
 
