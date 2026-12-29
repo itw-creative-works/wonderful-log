@@ -6,7 +6,7 @@
   "scripts": {
     "test": "npm run prepare && ./node_modules/mocha/bin/mocha test/ --recursive --timeout=10000",
     "prepare": "node -e \"require('prepare-package')()\"",
-    "prepare:watch": "nodemon -w ./src -e '*' --exec 'npm run prepare'"
+    "prepare:watch": "node -e \"require('prepare-package/watch')()\""
   },
   "engines": {
     "node": ">=12"
@@ -28,14 +28,17 @@
   "preparePackage": {
     "input": "./src",
     "output": "./dist",
-    "replace": {}
-  },
-  "dependencies": {
-    "itwcw-package-analytics": "^1.0.4"
+    "replace": {},
+    "type": "copy",
+    "hooks": {}
   },
   "devDependencies": {
     "mocha": "^8.4.0",
-    "node-powertools": "^1.4.4",
-    "prepare-package": "^1.1.12"
+    "node-powertools": "^3.0.1",
+    "prepare-package": "^2.3.0"
+  },
+  "private": false,
+  "publishConfig": {
+    "access": "public"
   }
 }
